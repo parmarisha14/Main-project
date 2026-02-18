@@ -1,0 +1,14 @@
+.sidebar-menu .nav-link {
+  padding: 10px 12px;
+  border-radius: 5px;
+}
+
+.sidebar-menu .nav-link:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.active-link {
+  background-color: #0d6efd !important;
+  color: white !important;
+  border-radius: 5px;
+}

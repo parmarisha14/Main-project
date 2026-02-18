@@ -1,0 +1,94 @@
+
+.add-product-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background: #f3f4f6;
+  min-height: 100vh;
+}
+
+.add-product-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 30px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+  animation: fadeIn 0.4s ease;
+}
+
+.card-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #111827;
+  border-bottom: 3px solid #111827;
+  padding-bottom: 10px;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.add-product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Input & Select */
+.add-product-form input,
+.add-product-form select,
+.add-product-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+
+.add-product-form input:focus,
+.add-product-form select:focus,
+.add-product-form textarea:focus {
+  border-color: #111827;
+  background: #ffffff;
+  box-shadow: 0 0 5px rgba(31, 41, 55, 0.3);
+}
+
+
+.add-product-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+
+.submit-btn {
+  padding: 12px;
+  background: #111827;
+  color: white;
+  font-size: 17px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.25s;
+  font-weight: 600;
+}
+
+.submit-btn:hover {
+  background: #1f2937;
+  transform: translateY(-2px);
+}
+
+
+.error-message {
+  color: red;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 10px;
+}

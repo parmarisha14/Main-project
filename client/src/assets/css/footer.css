@@ -1,0 +1,66 @@
+.footer-section {
+  background-color: #014874;
+  color: #ffffff;
+  width: 100%;
+  padding: 20px;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.page-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-container > main {
+  flex: 1;
+}
+
+.footer-logo {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.logo-text {
+  color: #ffffff;
+}
+
+.subscribe-btn {
+  background-color: #ffffff;
+  color: #014874;
+  font-weight: 600;
+}
+
+.signup-btn {
+  background-color: #00cfff;
+  color: #014874;
+  font-weight: 600;
+}
+
+.social-icon {
+  font-size: 20px;
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  color: #00cfff;
+}
+
+.footer-links li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-links li:hover {
+  color: #00cfff;
+  margin-left: 5px;
+}
